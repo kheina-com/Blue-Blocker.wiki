@@ -13,8 +13,8 @@ Blue Blocker is available on both [Chrome](https://chrome.google.com/webstore/de
 2. search "version" in the search bar
 3. version information should be highlighted that says "Version xxx.x.x (64-bit)"
 
-Include both this version info along with your OS!
-ex: Chrome Version 114.0.5735.198 (Official Build) (arm64) on MacOs
+Include both this version info along with your OS!  
+ex: Chrome Version 114.0.5735.198 (Official Build) (arm64) on MacOs  
 or: Firefox 114.0.2 64 bit on Windows 11
 
 ## Extension Version
