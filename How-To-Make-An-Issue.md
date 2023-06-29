@@ -1,4 +1,6 @@
-When you make an issue, it's a good idea to collect some general information about your browser, the extension version, and some logging information. This page will walk you through the steps to gather all of this information!
+Go to the [issues page](https://github.com/kheina-com/Blue-Blocker/issues) and click "New Issue" in the top right. Depending on your issue, you may be asked to collect different things to debug it. But, in general, it's a good idea to at least include your [browser information](#browser-information) and [extension version](#extension-version) along with a brief description of the problem.
+
+# How To Collect Debug Info
 
 ## Browser Information
 Blue Blocker is available on both [Chrome](https://chrome.google.com/webstore/detail/blue-blocker/jgpjphkbfjhlbajmmcoknjjppoamhpmm) and [Firefox](https://addons.mozilla.org/en-US/firefox/addon/blue-blocker/), though it can be used by any chromium based browser. If you're not using Chrome or Firefox, you may need to google how to retrieve your browser version
