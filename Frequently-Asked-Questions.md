@@ -1,5 +1,11 @@
 Any frequently asked questions will be added and answered here. If there's an issue that keeps popping up, we'll add it here with a link to the answer.
 
+# Index
+- [What's with the new permissions?](#whats-with-the-new-permissions)
+- [Can I use this on firefox mobile?](#can-i-use-this-on-firefox-mobile)
+
+-----
+
 ## What's with the new permissions?
 Blue Blocker [v0.3.0](https://github.com/kheina-com/Blue-Blocker/pull/143) was pushed to the Chrome Web Store on June 27th added the ability for other extensions to integrate with it, allowing those extensions to either [send additional users to Blue Blocker](https://github.com/kheina-com/Blue-Blocker/pull/143/files#diff-81eb772327ae14d98a807c91981d882a4a051c5352bdcffa18d7276aa254d729R64-R91) or [have Blue Blocker send users to these extensions](https://github.com/kheina-com/Blue-Blocker/pull/143/files#diff-3cc490302b79321eb38cc902ba2bc669600333b6e8428e4ac75981e3d5262550R505-R557).
 
