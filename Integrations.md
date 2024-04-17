@@ -54,6 +54,6 @@ interface ResponseToExternal {
 
 ## Issues and suggestions
 ### For extension developers
-If you find any errors in how BlueBlocker integrates with your extension, please create an issue in this repo. If possible please include any relevant logs (from both extensions please), and browser/platform information (e.g. Chrome 110 on Windows 11). Also feel free to use issues to suggest changes and/or enhancements to the integration API.
+If you find any errors in how BlueBlocker integrates with your extension, please create an issue in this repo. If possible please include any relevant logs (from both extensions please), and browser/platform information (e.g. Chrome 110 on Windows 11). See [[How To Make An Issue]]. Also feel free to use issues to suggest changes and/or enhancements to the integration API.
 ### For users
-Feel free to create an issue (in this repo) if you find errors. If possible please include any relevant logs (from both extensions please), and browser/platform information (e.g. Chrome 110 on Windows 11). If the other extension is open source, please include a link to that repo and tag the author in your issue. If you create an issue on the other extension's repo, please tag a BlueBlocker maintainer (preferably @rougetimelord or @cooljeanius).
+Feel free to create an issue (in this repo) if you find errors. If possible please include any relevant logs (from both extensions please), and browser/platform information (e.g. Chrome 110 on Windows 11). See [[How To Make An Issue]]. If the other extension is open source, please include a link to that repo and tag the author in your issue. If you create an issue on the other extension's repo, please tag a BlueBlocker maintainer (preferably @rougetimelord or @cooljeanius).
