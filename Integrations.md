@@ -16,11 +16,11 @@ If an integration has a state that allows sending, BlueBlocker will send all use
 ```ts
 interface BlueBlockerMessage {
   action: 'check_twitter_user',
-  data: BlueBlockerUser, // see src/global.d.ts
+  data: BlueBlockerUser,
   refid: number
 }
 ```
-After receiving the message the external extension is expected to send back a message with the following interface:
+For details on the BlueBlockerUser interface, see [src/global.d.ts](https://github.com/kheina-com/Blue-Blocker/blob/main/src/global.d.ts#L22C1-L45C2). After receiving the message the external extension is expected to send back a message with the following interface:
 ```ts
 interface ExternalResponse {
   status: "SUCCESS" | "ERROR",
@@ -40,10 +40,10 @@ interface ExternalMessage {
   name?: string, // only used if action == "BLOCK"
   screen_name?: string, // only used if action == "BLOCK"
   reason?: string, // only used if action == "BLOCK"
-  data?: BlockUser // see src/global.d.ts 
+  data?: BlockUser // only used if action == "block_user"
 }
 ```
-After handling the message, BlueBlocker will respond with an object with the following interface:
+For details on the BlockUser interface see [src/global.d.ts](https://github.com/kheina-com/Blue-Blocker/blob/main/src/global.d.ts#L105C1-L110C2). After handling the message, BlueBlocker will respond with an object with the following interface:
 ```ts
 interface ResponseToExternal {
   status: "ERROR" | "SUCCESS",
